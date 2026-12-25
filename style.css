@@ -38,13 +38,15 @@ main > section { padding: clamp(56px, 8vw, 104px) var(--gutter); }
 .links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; font-weight: 700; }
 
 /* Day job */
-.migrations { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 36px clamp(32px, 6vw, 96px); align-items: center; }
+.migrations, .industries { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 36px clamp(32px, 6vw, 96px); align-items: center; }
 .migrations h2 { margin-bottom: 18px; }
 .migrations table { width: 100%; table-layout: fixed; border-collapse: collapse; text-align: left; }
 .migrations caption { text-align: left; color: var(--muted); padding-bottom: 14px; }
 .migrations th { font-weight: 400; color: var(--muted); padding: 0 16px 8px 0; }
 .migrations td { border-top: 1px solid var(--line); padding: 18px 16px 18px 0; font-size: clamp(1.15rem, 2vw, 1.6rem); line-height: 1.2; }
 .migrations td:last-child { font-weight: 800; }
+
+.industries { padding-top: 0; align-items: start; }
 
 /* Toot Tube */
 .game { background: var(--mist); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px clamp(32px, 6vw, 96px); }
@@ -92,7 +94,7 @@ footer a:hover { color: #000; }
   .hero video { position: static; display: block; height: 52vh; }
   .intro { width: auto; margin: -44px 16px 0; }
   #pause { top: 12px; right: 12px; bottom: auto; }
-  .migrations, .game, main > .project, .stack { grid-template-columns: minmax(0, 1fr); }
+  .migrations, .industries, .game, main > .project, .stack { grid-template-columns: minmax(0, 1fr); }
   .crew { grid-template-columns: repeat(4, 1fr); }
 }
 @media (max-width: 480px) {
