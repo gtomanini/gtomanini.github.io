@@ -50,6 +50,7 @@ a:hover { text-decoration-thickness: 2px; }
 .split + .split { padding-top: 0; }
 .rows div { display: grid; grid-template-columns: 9em 1fr; gap: 2px 20px; padding: 14px 0; border-top: 1px solid var(--line); }
 .rows dt { font-weight: 600; }
+.rows p + p { margin-top: 8px; }
 
 .projects { border-top: 1px solid var(--line); }
 article { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px var(--gap); align-items: center; padding: 44px 0; border-bottom: 1px solid var(--line); }

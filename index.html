@@ -51,10 +51,18 @@
     <h2 id="h-experience">Experience across industries</h2>
     <dl class="rows">
       <div><dt>Banking</dt><dd>Current role: migrating legacy systems with AI</dd></div>
+      <div><dt>Fintech</dt><dd>
+        <p>A payment gateway that processed more than 2,000 transactions per second.</p>
+        <p>On the same project, I was responsible for evolving and supporting the PHP plugins that connected WooCommerce, PrestaShop and Magento stores to its API.</p>
+        <p class="muted">Java, Spring Boot, PHP</p>
+      </dd></div>
+      <div><dt>Aerospace</dt><dd>
+        <p>A system that managed the flow of aircraft parts. Each type of material had its own workflow for being offered to other departments, so that usable parts were not wasted or scrapped.</p>
+        <p>I built an asynchronous processing service for it with Spring Batch.</p>
+        <p class="muted">Java, Angular, Spring Batch, Amazon SQS, Azure DevOps</p>
+      </dd></div>
       <div><dt>E-commerce</dt><dd>A Dutch online store that operates across Europe</dd></div>
       <div><dt>Ticketing</dt><dd>Online ticket sales for events, concerts and theaters</dd></div>
-      <div><dt>Aerospace</dt><dd>Projects for the aerospace industry</dd></div>
-      <div><dt>Fintech</dt><dd>Projects for financial technology companies</dd></div>
     </dl>
   </section>
 
@@ -64,12 +72,23 @@
       <div><dt>Backend</dt><dd>Java, Spring Boot, Spring Batch, PHP, Laravel</dd></div>
       <div><dt>Frontend</dt><dd>Angular, Vue, React</dd></div>
       <div><dt>Data</dt><dd>PostgreSQL, MySQL, Redis</dd></div>
-      <div><dt>Infrastructure</dt><dd>Docker, AWS, Azure, GCP</dd></div>
+      <div><dt>Infrastructure</dt><dd>Docker, AWS, Amazon SQS, Azure, Azure DevOps, GCP</dd></div>
     </dl>
   </section>
 
   <section class="projects" id="projects" aria-labelledby="h-projects">
     <h2 id="h-projects">Personal projects</h2>
+
+    <article>
+      <div>
+        <h3>Toot Tube</h3>
+        <p>A real-time multiplayer browser game for up to four players, with built-in voice chat.</p>
+        <p>The server runs the physics at 60 Hz and has the final word, while browsers interpolate between its snapshots. Voice is peer-to-peer over WebRTC, with a TURN relay for restrictive networks.</p>
+        <p class="muted">TypeScript, Phaser 4, Colyseus, WebRTC</p>
+        <p class="links"><a href="https://toot-tube.onrender.com/">Play it</a> <a href="https://github.com/gtomanini/Toot-Tube">Source code</a></p>
+      </div>
+      <video controls muted loop playsinline preload="none" poster="assets/toot-tube.jpg" src="assets/toot-tube.mp4" aria-label="Toot Tube gameplay"></video>
+    </article>
 
     <article>
       <div>
@@ -114,17 +133,6 @@ GET  /actuator/prometheus</code></pre>
         <div><dt>Operations</dt><dd>Audit log, Prometheus and Grafana dashboards</dd></div>
         <div><dt>Delivery</dt><dd>Deploys to Oracle Cloud on every push to main</dd></div>
       </dl>
-    </article>
-
-    <article>
-      <div>
-        <h3>Toot Tube</h3>
-        <p>A real-time multiplayer browser game for up to four players, with built-in voice chat.</p>
-        <p>The server runs the physics at 60 Hz and has the final word, while browsers interpolate between its snapshots. Voice is peer-to-peer over WebRTC, with a TURN relay for restrictive networks.</p>
-        <p class="muted">TypeScript, Phaser 4, Colyseus, WebRTC</p>
-        <p class="links"><a href="https://toot-tube.onrender.com/">Play it</a> <a href="https://github.com/gtomanini/Toot-Tube">Source code</a></p>
-      </div>
-      <video controls muted loop playsinline preload="none" poster="assets/toot-tube.jpg" src="assets/toot-tube.mp4" aria-label="Toot Tube gameplay"></video>
     </article>
   </section>
 </main>
