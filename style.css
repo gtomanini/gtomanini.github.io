@@ -32,6 +32,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* Opening: the pitch, beside the migrations */
 .hero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); min-height: min(76vh, 660px); border-top: 1px solid var(--line); }
 .pitch { align-self: center; padding: 56px var(--gap) 56px var(--gutter); }
+.pitch img { display: block; width: clamp(112px, 11vw, 144px); height: auto; margin-bottom: 26px; }
 .pitch p { margin-top: 20px; max-width: 34em; }
 .pitch h1 + p { font-size: 1.25rem; line-height: 1.5; margin-top: 26px; }
 .pitch .links { margin-top: 30px; }
